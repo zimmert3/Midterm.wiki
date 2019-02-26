@@ -13,6 +13,8 @@ More precisely, servos are controlled using pulse width modulation (PWM) sent th
 Image from https://www.servocity.com/how-does-a-servo-work
 
 
+
+
 --- Micro Servo 9g (SG90) --- 
 The main servo motor I used in this assignment was a T/ANKONGRC Micro Servo 9g SG90 Analog (http://www.ee.ic.ac.uk/pcheung/teaching/de1_ee/stores/sg90_datasheet.pdf).
 This motor turns 180 degrees (90 in both directions). It has a torque of 1.8 kg-cm, and a speed of .12 sec/60 degrees. 
