@@ -21,4 +21,9 @@ Image from https://www.servocity.com/how-does-a-servo-work
 
 --- Micro Servo 9g (SG90) --- 
 * The main servo motor I used in this assignment was a T/ANKONGRC Micro Servo 9g SG90 Analog (http://www.ee.ic.ac.uk/pcheung/teaching/de1_ee/stores/sg90_datasheet.pdf).
-This motor turns 180 degrees (90 in both directions). It has a torque of 1.8 kg-cm, and a speed of .12 sec/60 degrees. 
+This motor turns 180 degrees (90 in both directions). It has a torque of 1.8 kg-cm, and a speed of .12 sec/60 degrees.
+* NOTE: A servo that has 360 degree limits (0 degrees to 360 degrees, or 180 degrees both ways from the center) can be controlled the same way as the 180 degree servo used for this project. It however would have the added functionality of greater rotation limits.  HOWEVER, many 360 degree servos are continuous 360 degree servos, which have different functionality.
+
+--- KOOKYE Micro Servo Motor (continuous 360 degree rotation) ---
+* Many 360 degree servos work continuously. These servos are for continuous rotation at set speed, not for turning to precise angles. The KOOKYE EAEC100300 is one such servo that I experimented with for this project. It only takes speed and direction as parameters. When the input pulse is 1ms to 1.5ms, the servo rotates forward (fastest when it is 1ms, the servo will stop rotating when reaching 1.5ms). When the input pulse is 1.5 to 2ms, the servo rotates backward(with 2ms being the fastest, stopping when it reaches 1.5ms. 
+http://kookye.com/2016/02/01/kookye-360-degree-unlimited-rotation-micro-servo-motor-for-telecar-robot-helicopter/
