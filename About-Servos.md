@@ -12,9 +12,13 @@ Signals are sent through the control wire to give the desired position. When the
 
 Image from https://www.servocity.com/how-does-a-servo-work
 
-
-
+--- Common Applications of Servo Motors ---
+* Robotics
+* Auto-focus in cameras
+* Robotic vehicles
+* Metal forming and metal cutting machines
+* Antenna positioning
 
 --- Micro Servo 9g (SG90) --- 
-The main servo motor I used in this assignment was a T/ANKONGRC Micro Servo 9g SG90 Analog (http://www.ee.ic.ac.uk/pcheung/teaching/de1_ee/stores/sg90_datasheet.pdf).
+* The main servo motor I used in this assignment was a T/ANKONGRC Micro Servo 9g SG90 Analog (http://www.ee.ic.ac.uk/pcheung/teaching/de1_ee/stores/sg90_datasheet.pdf).
 This motor turns 180 degrees (90 in both directions). It has a torque of 1.8 kg-cm, and a speed of .12 sec/60 degrees. 
