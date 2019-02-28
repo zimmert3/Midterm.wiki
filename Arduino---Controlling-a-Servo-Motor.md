@@ -1,6 +1,11 @@
 --- What Arduino functions can be used to control a Servo Motor ---
+servo.attach(pin) --> attaches servo to the given pin (for setup of the servo).
+servo.write(degrees) --> turns servo to value in degrees.
+servo.WriteMicroseconds(t) --> Sets the angle of the servo using PWM (standard servo: 1000 is fully CCW, 2000 s fully CW, 1500 is center)
+servo.read() --> returns the current angle of the servo
+servo.attached() --> checks to see if the servo is attached to a pin (returns true or false)
+servo.detach() --> detaches the servo from whatever pin it's attached to.
 
-... Add info on arduino functions :)
 
 
 --- Controlling the speed of a Servo Motor ---
