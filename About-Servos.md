@@ -27,4 +27,4 @@ This motor turns 180 degrees (90 in both directions). It has a torque of 1.8 kg-
 --- KOOKYE Micro Servo Motor (continuous 360 degree rotation) ---
 * Many 360 degree servos work continuously. These servos are for continuous rotation at set speed, not for turning to precise angles. The KOOKYE EAEC100300 is one such servo that I experimented with for this project. It only takes speed and direction as parameters. When the input pulse is 1000 to 1500 microseconds, the servo rotates clockwise (fastest when it is 1ms, the servo will stop rotating when reaching 1500). When the input pulse is 1500 to 2000 microseconds, the servo rotates counter clockwise(with 2000 being the fastest, stopping when it reaches 1500 microseconds. 
 http://kookye.com/2016/02/01/kookye-360-degree-unlimited-rotation-micro-servo-motor-for-telecar-robot-helicopter/
-To control this servo, you need to find the speed of the servo you are using. You can then run the servo in the direction you want for a specific amount of time, then stop it. The delay time needed can be calculated given the motor speed and the number of degrees you want the servo to turn. 
+
