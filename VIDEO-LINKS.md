@@ -6,3 +6,6 @@ https://youtu.be/F2hH7A9wm3g
 
 Servo controlled by turning 10k ohm potentiometer (in Arduino)
 https://www.youtube.com/watch?v=1ypwbMWLIag&feature=youtu.be 
+
+360 degree continuous servo control in Arduino
+https://youtu.be/1ypwbMWLIag
